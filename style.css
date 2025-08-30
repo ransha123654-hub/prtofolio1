@@ -1,0 +1,164 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    background-color: rgb(1, 0, 15);
+    color: antiquewhite;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 0.5px;
+     background-color:rgb(2, 28, 65);
+} 
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #6e8fc0; 
+}
+.parent{
+    display: flex;
+    justify-content: space-around;
+}
+.parent .space img {
+    border-radius: 30px;
+    width:645px;
+    box-shadow: 5px 5px  #a7bcdba4;
+
+}
+.parent .words{
+    font-size:18px;
+}
+.first{
+    height: 409px;
+}
+.parent2{
+display: flex;
+justify-content: space-around;
+padding: 20px;
+}
+.parent2 img{
+    border-radius: 50px;
+    margin-left: 270px;
+    box-shadow: 6px 6px rgba(195, 195, 209, 0.61);
+}
+.parent2 .words1 {
+    margin-left:300 ;
+    font-size: 28px;
+}
+.parent3{
+    display: flex;
+justify-content: space-around;
+padding: 20px;
+}
+.parent3 img{
+     border-radius: 50px;
+    box-shadow: 5px 5px rgba(195, 195, 209, 0.61);
+    margin-bottom: 30px;
+}
+.parent3 .words2{
+    font-size: 25px;
+    margin-top: 50px;
+}
+.nnn{
+    border-radius: 30px;
+     /* box-shadow: 6px  6px rgb(1, 16, 37); */
+}
+.parent4 {
+  display: flex;
+  justify-content: space-between; /* يوزع النص والصورة */
+  align-items: center;
+  gap: 60px; /* المسافة بين النص والصورة */
+  margin: 0 100px;
+}
+
+.words4 {
+  width: 45%;
+  text-align: left; /* النص يفضل محاذي للشمال (أو حطي right لو عايزاه ع اليمين) */
+}
+
+.img4 {
+  width: 45%;
+}
+
+.same-size {
+  width: 100%;        
+  height: 300px;     
+  object-fit: contain; 
+  border-radius: 20px;
+}
+
+.nn1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.nn3 {
+  font-size: 20px;
+  line-height: 1.6;
+}
+.parent4 {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  gap: 60px; 
+  margin: 0 80px; 
+  flex-wrap: wrap;
+}
+
+.words4 {
+  width: 45%;
+  text-align: left; 
+}
+
+.img4 {
+  width: 45%;
+}
+
+.same-size {
+  max-width: 70%;        /* الصورة متكبرش عن الكونتينر */
+  height: auto;           /* تحافظ على أبعادها الطبيعية */
+  border-radius: 20px;    /* زوايا مدورة */
+  box-shadow: 0 4px 15px rgba(214, 220, 255, 0.76); /* ظل */
+  display: block;
+  margin: 0 auto;         /* الصورة تيجي في النص */
+}
+
+
+
+.nn1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.nn3 {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+
+@media (max-width: 768px) {
+  .words4, .img4 {
+    width: 100%; 
+    text-align: center;
+  }
+  .nn1 {
+    font-size: 32px;
+  }
+  .nn3 {
+    font-size: 18px;
+  }
+}
+.carousel-inner .carousel-item:last-child img {
+  width: 180%;   /* عرض أكبر */
+  height: 300px; /* نفس الارتفاع */
+  object-fit: contain;
+  border-radius: 80px;
+  box-shadow: 0 4px 15px rgba(172, 179, 223, 0.76);
+}

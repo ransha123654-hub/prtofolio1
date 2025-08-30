@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  overflow: hidden;
+}
+.space-scene {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+p{
+  color: rgb(255, 255, 255);
+}
+.planet {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 725px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 50%;
+  z-index: 2;
+}
+.planet.left {
+  left: -436px;
+  filter: brightness(130%) contrast(150%);
+  padding-top: 197px;
+}
+.planet.right {
+  right: -350px;
+  filter: brightness(90%) contrast(150%);
+  padding-bottom: 197px;
+
+}
+.layer{
+  background-color: rgb(26, 25, 25);
+  opacity: 50px;
+  width: 400px;
+  height: 100vh;
+  position: absolute;
+  margin-left: 240px;
+ color: aliceblue;
+  font-size: 22px;
+  padding: 10px;
+}
+.title{
+  font-size: 50px;
+}
+.layer p{
+  margin-top: 0px;
+  position: relative;
+  /* z-index:5; */
+}
+.total{
+  display: flex;
+  justify-content:space-evenly;
+  width:800px;
+  position: absolute;
+  bottom:30px ;
+  left: 400px;
+  font-size: 24px;
+}
+.you .card1{
+  display: flex;
+  position: absolute;
+}
+.you{
+  position: relative;
+}
+.spanp{
+  font-size: 65px;
+}
+.smallest{
+  font-size: 20px;
+}

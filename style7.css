@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.parent{
+    background-image: url(./bg-earth.png);
+     background-size: cover;  
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-around;
+   
+    
+}
+body{
+    color: aliceblue;
+}
+.the{
+    font-size: 33px;
+}
+.SATURN{
+    font-size: 160px;
+}
+.third{
+    font-size: 20px;
+}
+.title {
+  font-size: 30px;
+  color: white;
+}
+.orange-line {
+  width: 90px;           
+  height: 6px;           
+  background-color: rgb(194, 179, 115); 
+  border-radius: 2px;    
+  margin-top: 5px;      
+}
+.photo img {
+    width: 670px;
+    padding-top: 70px;
+}
+.words{
+    padding: 17px;
+}

@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgb(8, 8, 8);
+    color: aliceblue;
+}
+.title{
+    font-size: 32px;
+    text-align: center;
+}
+.img img{
+    margin-left: 675px;
+    margin-top: 100px;
+    width: 50%;;
+}
+.sun{
+    display: flex;
+    font-size: 22px;
+    position: absolute;
+    left: 250px;
+    top: 380px;
+}
+.sun .words1 {
+   padding-left: 17px;
+}
+.barmometer{
+    display: flex;
+    font-size: 22px;
+    position: absolute;
+    left: 130px;
+    top: 630px;
+    font-size: 24px;
+}
+.barmometer .words2{
+   padding-left: 10px;
+
+}
+.oc2{
+    display: flex;
+    font-size: 22px;
+    position: absolute;
+    left: 60px;
+    top: 850px;
+    font-size: 21px;
+}
+.oc2 .words3{
+   padding-left: 15px;
+}
+                                    
+.volcano{
+    display: flex;
+    font-size: 22px;
+    position: absolute;
+    left: 90px;
+    top: 1087px;
+    font-size: 21px;
+}
+.volcano .words4{
+   padding-left: 15px;
+}
+.volcano img{
+    width: 175px;
+}
+                                    
+.rocket{
+    display: flex;
+    font-size: 22px;
+    position: absolute;
+    left: 240px;
+    top: 1330px;
+    font-size: 21px;
+}
+.rocket .words5{
+   padding-left: 15px;
+}
+.rocket img{
+    width: 175px;
+}
+                                    

@@ -1,0 +1,85 @@
+body{
+    color: azure;
+    background-color: rgb(0, 3, 15);
+}
+.plotu{
+    display: flex;
+    justify-content: space-around;
+    padding: 22px;
+}
+.plotu img{
+    border-radius: 70px;
+    /* padding:10px; */
+    margin-left: 110px;
+}
+.polto{
+    font-size: 70px
+}
+.plotu .words {
+    margin-right: 110px;
+    font-size: 15px;
+}
+.plotu .words .ploto3{
+    font-size: 18px;
+}
+.sun{
+    display: flex;
+    justify-content: space-around;
+    padding: 32px;
+}
+.sun img{
+    border-radius: 90px;
+    /* padding:10px; */
+   margin-left: 280px; 
+    margin-top: 120px;
+}
+.ss{
+    font-size: 70px
+}
+.sun .words1 {
+    margin-left: 80px;
+    font-size: 15px;
+}
+.sun .words1 .sunn{
+    font-size: 20px;
+}
+.moon{
+    display: flex;
+    justify-content: space-around;
+    padding: 22px;
+}
+.moon img{
+    border-radius: 70px;
+    /* padding:10px; */
+    margin-left: 60px;
+    width:43%;
+
+}
+.moo{
+    font-size: 70px
+}
+.moon .words2 {
+    margin-right: 90px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.moon .words2 .moon1{
+    font-size: 18px;
+}
+.moon .moon1 {
+    /* margin-left:30px; */
+}
+.star{
+    display: flex;
+    justify-content: space-around;
+}
+.star .starr{
+    font-size: 70px;
+}
+.star .img3 img{
+     border-radius: 70px;
+     margin-left: 270px;
+}
+.star .word3 {
+    padding-left: 90px;
+}
